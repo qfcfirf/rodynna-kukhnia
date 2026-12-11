@@ -1,7 +1,26 @@
 <!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#214b3c"><title>Родинна кухня</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf7ed;color:#26382d;font:17px/1.5 system-ui,sans-serif}main,header{max-width:980px;margin:auto;padding:20px clamp(18px,5vw,60px)}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ccc9b8}header strong{font: bold 22px Georgia,serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid #aeb8a9;border-radius:8px;background:transparent;color:inherit;padding:9px 14px}button:hover,button:focus-visible{background:#e2ebdd}.primary{background:#214b3c;color:white;border:0}.primary:hover,.primary:focus-visible{background:#34684f}.hero{background:#214b3c;color:#fff4d8;border-radius:16px;margin:12px 0 28px;padding:clamp(26px,6vw,62px);position:relative;overflow:hidden}.hero:after{content:"✳";position:absolute;right:-18px;top:-95px;font:320px Georgia;color:#b1c19133;pointer-events:none}.hero h1{position:relative;font:normal clamp(38px,7vw,72px)/1.07 Georgia,serif;margin:0}.hero p{margin:14px 0 0}.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}.tools button{border-radius:24px;padding:6px 15px}.tools [aria-pressed=true]{background:#263e31;color:white}h2,h3{font-family:Georgia,serif}h2{font-size:30px;margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:15px}.card{width:100%;text-align:left;background:#fffdf6;border:1px solid #d6cfba;border-top:5px solid #ab5136;border-radius:5px;padding:21px;display:grid;align-content:start;gap:10px}.card:nth-child(even){border-top-color:#748449}.card b{font:600 25px Georgia,serif}.card small{color:#5d6457}.card span{font-size:15px}.foot{margin:32px 0 8px;color:#586454;font-size:14px}.foot button{font-size:14px;margin:4px}dialog{border:1px solid #b7bfad;border-radius:14px;background:#fffdf5;color:inherit;width:min(540px,94%);max-height:88dvh;padding:24px}dialog::backdrop{background:#12221988}.close{float:right}label{display:block;font-weight:600;margin:12px 0}input,textarea{width:100%;border:1px solid #acb5a7;background:white;padding:9px;border-radius:6px;color:#26382d}textarea{min-height:84px}#detail p{white-space:pre-line}#message{font-size:15px}.action{margin-top:12px}
-</style>
-<header><strong>✳ Родинна кухня</strong></header><main><section class="hero"><h1>Книга рецептів</h1><p>Страви, до яких хочеться повертатися.</p></section><h2>Колекція</h2><nav aria-label="Фільтр за кухнею" class="tools" id="filters"></nav><div class="grid" id="cards"></div><footer class="foot"><button id="backup" hidden>Завантажити копію моїх рецептів</button></footer><p role="status" id="message"></p></main>
-<dialog id="detail"><button class="close" aria-label="Закрити">×</button><article></article></dialog>
-<script src="app.js"></script></html>
+details.card{display:block;align-self:start}details.card[hidden]{display:none}summary{cursor:pointer}summary small,summary b{display:block}details p{white-space:pre-line}</style>
+<header><strong>✳ Родинна кухня</strong></header><main><section class="hero"><h1>Книга рецептів</h1><p>Страви, до яких хочеться повертатися.</p></section><h2>Колекція</h2><nav aria-label="Фільтр за кухнею" class="tools" id="filters"></nav><div class="grid" id="cards"><details class="card" data-id="khinkali" data-cuisine="Грузинська">
+<summary><small>Грузинська кухня</small><b>Тісто для хінкалі</b></summary>
+<h3>Інгредієнти</h3><p>500 г пшеничного борошна
+230–250 мл води
+1 ч. л. солі</p>
+<h3>Приготування</h3><p>Розчини сіль у воді. Додай до борошна спочатку 230 мл, решту підливай поступово.
+Виміси до однорідності. Накрий і залиш на 30–40 хвилин.
+Поділи на шматочки та розкачай кружальця для начинки.</p>
+<h3>Мої примітки</h3><p>Стартовий варіант для проби.</p></details>
+<details class="card" data-id="deruny" data-cuisine="Українська">
+<summary><small>Українська кухня</small><b>Картопляні деруни</b></summary>
+<h3>Інгредієнти</h3><p>500 г картоплі
+1 невелика цибулина
+1 яйце
+1 ст. л. борошна
+Сіль та олія для смаження</p>
+<h3>Приготування</h3><p>Дрібно натри картоплю й цибулю. Злегка відіжми зайву рідину.
+Додай яйце, борошно й сіль.
+Викладай ложкою тонкі деруни на розігріту сковорідку з олією. Смаж на середньому вогні з обох боків до золотистої скоринки й м’якої середини.</p>
+<h3>Мої примітки</h3><p>Подавати зі сметаною.</p></details></div><footer class="foot"><button id="backup" hidden>Завантажити копію моїх рецептів</button></footer><p role="status" id="message"></p></main>
+
+<script src="app.js?v=static-cards-1"></script></html>
